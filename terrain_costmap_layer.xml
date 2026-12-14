@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<library path="terrain_costmap_layer">
+  <class  name="terrain_costmap_layer::TerrainLayer"  type="terrain_costmap_layer::TerrainLayer"  base_class_type="nav2_costmap_2d::Layer">
+
+    <description>
+      Terrain costmap layer plugin for Nav2.
+    </description>
+
+  </class>
+</library>
